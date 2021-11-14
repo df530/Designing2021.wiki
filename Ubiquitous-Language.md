@@ -1,8 +1,6 @@
 Here you can find ubiquitous language -- dictionary with terms, which will be used in documentation, code and other places.
 
 The ubiquitous language is divided by bounded context, where there are no contradictions in terms.
-# Table of content
-- [Web application context](#web-application-context)
 
 # Web application context
 ### Book's meta
