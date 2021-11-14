@@ -13,4 +13,4 @@ The ubiquitous language is divided by bounded context, where there are no contra
 ### Book's profile
 - Data, which contains whole information about book (except for content) like title, author, description, size, number of readers and etc. Moreover it contains links on popular comments and quotes.
 - It will be used for displaying profile in user applications.
-- Not confuse with [book's meta](books-meta).
+- Not confuse with [book's meta](#books-meta).
